@@ -1,14 +1,5 @@
 # SpendWise - Smart Expense Tracker
 
-SpendWise is a full-stack personal finance application for recording income and expenses, monitoring budgets, tracking savings goals, managing recurring payments, and reviewing spending insights. It includes an AI-assisted financial copilot with a deterministic offline mode, alongside a DevOps setup for containerization, CI, and Kubernetes deployment.
-
-> **Project type:** Full-stack web application + DevOps deployment demonstration  
-> **Runtime:** Node.js 20+  
-> **Frontend:** React 18, Vite, Chart.js  
-> **Backend:** Node.js, Express  
-> **Containerization:** Docker, Docker Compose  
-> **Automation and deployment:** Jenkins, GitHub Actions, Ansible, Kubernetes
-
 
 <p align="center">
   <img src="https://img.shields.io/badge/SpendWise-AI-6366F1?style=for-the-badge&logo=cashapp&logoColor=white" />
@@ -47,6 +38,15 @@ SpendWise is a full-stack personal finance application for recording income and 
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
+
+SpendWise is a full-stack personal finance application for recording income and expenses, monitoring budgets, tracking savings goals, managing recurring payments, and reviewing spending insights. It includes an AI-assisted financial copilot with a deterministic offline mode, alongside a DevOps setup for containerization, CI, and Kubernetes deployment.
+
+> **Project type:** Full-stack web application + DevOps deployment demonstration  
+> **Runtime:** Node.js 20+  
+> **Frontend:** React 18, Vite, Chart.js  
+> **Backend:** Node.js, Express  
+> **Containerization:** Docker, Docker Compose  
+> **Automation and deployment:** Jenkins, GitHub Actions, Ansible, Kubernetes
 
 ---
 
